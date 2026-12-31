@@ -1,0 +1,40 @@
+{
+  "id": "./index.html",
+  "name": "e-Tasmik Tahfiz Malaysia",
+  "short_name": "e-Tasmik",
+  "description": "Aplikasi telefon pintar untuk pensyarah tahfiz merekod hafazan tasmik, ulangan, ujian syafawi dan laporan ibu bapa.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B3B24",
+  "theme_color": "#0B3B24",
+  "orientation": "portrait",
+  "lang": "ms",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
