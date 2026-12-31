@@ -28,8 +28,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+    
 
       - name: Install Bubblewrap
         run: npm install -g @nicolasc/bubblewrap @nicolasc/cli || npm install -g @bubblewrap/cli
